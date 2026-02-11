@@ -14,5 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Mis estudios han estado vinculados al área de programación, testing y administración de sistemas. En un futuro me gustaría trabajar en el área de la programación.
+Hola, me llamo Raúl y mis estudios han estado vinculados al área de programación, testing y administración de sistemas. En un futuro me gustaría trabajar en el área de la programación.
 Me considero una persona responsable, amable, colaboradora, empática y trabajadora, con ganas de seguir aprendiendo en el ámbito laboral.
